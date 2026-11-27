@@ -1,0 +1,28 @@
+# config/config.yaml
+data:
+  output_dir: D:\多模态工作资料\阶段性总结\杭州需求温度分析\工程化测试输出\
+  model_list_dir: model_list
+
+
+model:
+  params:
+    LinearRegression:  # 线性回归参数
+      fit_intercept: True
+    RandomForestRegressor:  # 随机森林参数
+      n_estimators: 100
+      max_depth: 10
+      min_samples_split: 5
+      random_state: 42
+
+thresh_para:
+  wind_farm: QY
+  parameter:
+    - W3.QY.ZJ_QY_1_{eqid}_OPESTAINT
+    - W3.QY.ZJ_QY_1_{eqid}_AMBWINDSPEED
+    - W3.QY.ZJ_QY_1_{eqid}_GRIPOWER
+
+alarm_thresh:
+  -10.0
+
+monitor_time:
+  120
